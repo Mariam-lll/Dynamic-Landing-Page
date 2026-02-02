@@ -1,0 +1,541 @@
+/* ---- Base Rules ---- */
+
+/* Raleway Font */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+/* Poppins Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* Montserrat Font */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0A2239;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #05445E;
+    border-radius: 10px;
+    border: 2px solid #0A2239;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3A5C6D;
+}
+
+body {
+    background: linear-gradient(0deg, #0A2239 0%, #05445E 100%);
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Main Heading Styles */
+
+/* For Small Screens */
+h1 {
+    font-family: "Raleway", sans-serif;
+    font-size: 3.5em;
+    margin: 2em 1rem;
+    color: #D4F1F4;
+}
+
+/* For Medium and Large Screens */
+@media only screen and (min-width: 35em) {
+    h1 {
+        font-size: 7em;
+        margin: 1em 4rem 0;
+        color: #D4F1F4;
+    }
+}
+
+/* Sections heading styles */
+
+/* For Small Screens */
+h2 {
+    border-bottom: 3px solid #FF8C8C;
+    color: #D4F1F4;
+    font-family: "Poppins", sans-serif;
+    font-size: 2em;
+}
+
+/* For Medium and Large Screens */
+@media only screen and (min-width: 35em) {
+    h2 {
+        font-size: 4em;
+        color: #D4F1F4;
+    }
+}
+
+p {
+    line-height: 1.6em;
+    color: #D4F1F4;
+}
+
+/* ---- Layout Rules ---- */
+main {
+    margin: 10vh 1em 10vh;
+}
+
+.main-hero {
+    min-height: 40vh;
+    padding-top: 3em;
+}
+
+section {
+    position: relative;
+    min-height: 80vh;
+}
+
+/* Navigation Bar Styles*/
+.navbar__menu ul {
+    padding-left: 0;
+    margin: 0;
+    text-align: right;
+}
+
+.navbar__menu li {
+    display: inline-block;
+}
+
+/* Hides the Navigation Bar Menu on Small Screens */
+.navbar__menu .menu__link {
+    display: none;
+}
+
+/* For Medium and Large Screens */
+@media only screen and (min-width: 35em) {
+    .navbar__menu .menu__link {
+        font-family: "Poppins", sans-serif;
+        display: block;
+        padding: 1em;
+        font-weight: bold;
+        text-decoration: none;
+        color: #D4F1F4;
+    }
+}
+
+/* Add Text Shadow Effect on Hover For Menu Links */
+.navbar__menu .menu__link:hover {
+    color: #D4F1F4;
+    text-shadow: 0 0 10px #D4F1F4, 0 0 15px #D4F1F4;
+    transition: ease-in-out 0.3s all;
+}
+
+/* Menu Toggle Button Styles */
+
+/* For Small Screens */
+.navbar__menu .menu-toggle {
+    position: relative;
+    z-index: 10;
+    display: block;
+    padding: 1em;
+    font-size: 1em;
+    font-weight: bold;
+    color: #D4F1F4;
+    border: none;
+    background: transparent;
+}
+
+/* Hides the Menu Toggle Button on Medium and Large Screens */
+@media only screen and (min-width: 35em) {
+    .navbar__menu .menu-toggle {
+        display: none;
+    }
+}
+
+/* Add Text Shadow Effect on Hover For Menu Toggle Button */
+.navbar__menu .menu-toggle:hover {
+    text-shadow: 0 0 10px #D4F1F4, 0 0 15px #D4F1F4;
+    transition: ease-in-out 0.3s all;
+    cursor: pointer;
+}
+
+/* Styles For the Full-Fcreen Menu When Activated (For Small Screens) */
+#navbar__list.full-screen-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background: rgb(10, 34, 57, .9);
+}
+
+#navbar__list.full-screen-menu .menu__link.full-screen-menu {
+    font-family: "Poppins", sans-serif;
+    display: block;
+    width: 100vw;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    color: #D4F1F4;
+}
+
+/* Header Styles */
+.page__header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 5;
+    backdrop-filter: blur(10px);
+    transition-duration: .5s;
+    transition-timing-function: ease-in-out;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+/* Footer Styles */
+.page__footer {
+    font-family: "Montserrat", sans-serif;
+    background: #09384d;
+    padding: 3em;
+    color: #fff;
+}
+
+.page__footer p {
+    color: #fff;
+}
+
+/* ---- Theme Rules ---- */
+
+/* Landing Container Styles */
+/* For Small Screens */
+.landing__container {
+    padding: 1em;
+    text-align: left;
+}
+
+/* For Medium and Large Screens */
+@media only screen and (min-width: 35em) {
+    .landing__container {
+        max-width: 50em;
+        padding: 4em;
+    }
+}
+
+/* Styles For the .landing__container Inside Even-Numbered Sections */
+section:nth-of-type(even) .landing__container {
+    margin-right: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+/* Background Circles */
+section:nth-of-type(odd) .landing__container::before {
+    content: "";
+    background: #FF4EC7;
+    box-shadow: 0 0 20px #FF4EC7, 0 0 30px #FF4EC7, 0 0 40px #FF4EC7;
+    position: absolute;
+    z-index: -5;
+    width: 20vh;
+    height: 20vh;
+    border-radius: 50%;
+    opacity: 0;
+    transition: ease 0.5s all;
+}
+
+section:nth-of-type(even) .landing__container::before {
+    content: "";
+    background: #FF6B00;
+    box-shadow: 0 0 20px #FF6B00, 0 0 30px #FF6B00, 0 0 40px #FF6B00;
+    position: absolute;
+    top: 3em;
+    right: 3em;
+    z-index: -5;
+    width: 10vh;
+    height: 10vh;
+    border-radius: 50%;
+    opacity: 0;
+    transition: ease 0.5s all;
+}
+
+section:nth-of-type(even) .landing__container::after {
+    content: "";
+    background: #FFFF33;
+    box-shadow: 0 0 20px #FFFF33, 0 0 30px #FFFF33, 0 0 40px #FFFF33;
+    left: 3em;
+    bottom: -1em;
+    z-index: -5;
+    width: 25vh;
+    height: 25vh;
+    border-radius: 50%;
+    opacity: 0;
+    transition: ease 0.5s all;
+}
+
+section:nth-of-type(3n) .landing__container::after {
+    content: "";
+    background: #E100FF;
+    box-shadow: 0 0 20px #E100FF, 0 0 30px #E100FF, 0 0 40px #E100FF;
+    position: absolute;
+    right: 20vw;
+    bottom: -5em;
+    z-index: -5;
+    width: 15vh;
+    height: 15vh;
+    border-radius: 50%;
+    opacity: 0;
+    transition: ease 0.5s all;
+
+}
+
+section:nth-of-type(3n + 1) .landing__container::after {
+    content: "";
+    background: #BFFF00;
+    box-shadow: 0 0 20px #BFFF00, 0 0 30px #BFFF00, 0 0 40px #BFFF00;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: -5;
+    width: 15vh;
+    height: 15vh;
+    border-radius: 50%;
+    opacity: 0;
+    transition: ease 0.5s all;
+}
+
+section:nth-of-type(5n) .landing__container::after {
+    content: "";
+    background: #FF0033;
+    box-shadow: 0 0 20px #FF0033, 0 0 30px #FF0033, 0 0 40px #FF0033;
+    position: absolute;
+    right: 20vw;
+    bottom: -5em;
+    z-index: -5;
+    width: 15vh;
+    height: 15vh;
+    border-radius: 50%;
+    opacity: 0;
+    transition: ease 0.5s all;
+}
+
+/* ---- Theme State Rules ---- */
+
+/* Section Active Styles */
+section.active {
+    background: rgb(0, 0, 0);
+    background: linear-gradient(0deg,
+            rgba(0, 0, 0, 0.1) 0%,
+            rgba(0, 0, 0, 0) 100%);
+}
+
+section.active .landing__container::before {
+    opacity: 1;
+    animation: rotate 4s linear 0s infinite forwards;
+}
+
+section.active .landing__container::after {
+    opacity: 1;
+    animation: rotate 5s linear 0s infinite forwards reverse;
+}
+
+
+/* Section Active Styles Keyframe Animations */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg) translate(-1em) rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg) translate(-1em) rotate(-360deg);
+    }
+}
+
+/* Comments Section Styles */
+
+/* For Small Screens */
+.comments__container {
+    padding: 1em;
+    text-align: left;
+}
+
+/* For Medium and Large Screens */
+@media only screen and (min-width: 35em) {
+    .comments__container {
+        max-width: 50em;
+        padding: 4em;
+    }
+}
+
+/* Form Styles */
+
+/* For Small Screens */
+#comments__form {
+    background: rgb(255, 255, 255, .10);
+    padding: .5em;
+    border-radius: 10px;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+/* For Medium and Large Screens */
+@media only screen and (min-width: 35em) {
+    #comments__form {
+        padding: 1em;
+    }
+}
+
+/* Input Fields styles */
+.comments__field {
+    padding: .5em;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    justify-content: space-around;
+    gap: 1em;
+}
+
+label {
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    color: #D4F1F4;
+}
+
+/* For Small Screens */
+input,
+textarea {
+    background: transparent;
+    border: 1px solid #D4F1F4;
+    border-radius: 5px;
+    padding: .1em .5em;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6em;
+    color: #D4F1F4;
+    font-size: 1em;
+    resize: vertical;
+    transition-duration: .1s;
+    transition-timing-function: ease-in-out;
+    width: 100%;
+}
+
+/* For Medium and Large Screens */
+@media only screen and (min-width: 35em) {
+
+    input,
+    textarea {
+        width: 70%;
+    }
+}
+
+input:focus,
+textarea:focus {
+    background: #0A2239;
+    outline: 3px solid #D4F1F4;
+}
+
+textarea::placeholder {
+    font-style: italic;
+    color: #999;
+}
+
+.comments__submit {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+/* Submit Button Styles */
+.comments__submit button {
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    padding: 1em;
+    background: #FF8C8C;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    transition-duration: .3s;
+    transition-timing-function: ease-in-out;
+}
+
+/* Add Box Shadow Effect on Hover For Submit Button */
+.comments__submit button:hover {
+    cursor: pointer;
+    box-shadow: 0 0 10px #FF8C8C, 0 0 20px #FF8C8C, 0 0 30px #FF8C8C;
+}
+
+/* Comment styles */
+.comment {
+    padding: 1em;
+    width: 80vw;
+    border: 1px solid rgb(212, 241, 244, .20);
+    border-radius: 10px;
+    margin: 1em 0;
+}
+
+.comment__user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.comment__user-name {
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    font-size: 1em;
+    margin: 0;
+}
+
+.comment__user-email {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    font-size: .8em;
+}
+
+/* Scroll to Top Button Styles */
+
+/* For Small Screens */
+#scroll-to-top {
+    position: fixed;
+    bottom: 1.5em;
+    right: 1.5em;
+    width: 10vw;
+    heighT: 10VW;
+    font-size: 1em;
+    color: white;
+    background-color: #FF8C8C;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 10px rgb(0, 0, 0, .5);
+    transition-duration: .3s;
+    transition-timing-function: ease-in-out;
+}
+
+/* For Medium and Large Screens */
+@media only screen and (min-width: 35em) {
+    #scroll-to-top {
+        width: 5vw;
+        heighT: 5VW;
+        font-size: 1.5em;
+    }
+}
+
+/* Add Box Shadow Effect on Hover For Scroll to Top Button */
+#scroll-to-top:hover {
+    cursor: pointer;
+    box-shadow: 0 0 10px #FF8C8C, 0 0 20px #FF8C8C, 0 0 30px #FF8C8C;
+}
+
+.visible {
+    visibility: visible;
+}
+
+.hidden {
+    visibility: hidden;
+}
